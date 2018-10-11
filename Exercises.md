@@ -1,6 +1,6 @@
 lab Exercises:
 ==============
-<h4>
+<pre>
 1)Calculate simple interest using function concept.
 2)Given an array 'a' and another array 'b'.In a 35 elements are there.
 Write a program which will copy data from a to b.
@@ -18,4 +18,4 @@ Note:Dont use Sop on 4th line.
 2)Use only log4j.
 3)need to see comments.
 4)Always class names first letter shld be Capital.
-</h4>
+</pre>
