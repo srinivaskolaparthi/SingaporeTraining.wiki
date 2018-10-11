@@ -14,6 +14,8 @@ Hint:1)Go with manual.
   &&&
   
 
+5)Write a java Program to compare 2 arrays.
+
 Note:Dont use Sop on 4th question.
 2)Use only log4j.
 3)need to see comments.
