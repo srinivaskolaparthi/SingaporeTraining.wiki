@@ -14,7 +14,7 @@ Hint:1)Go with manual.
   &&&
   
 
-Note:Dont use Sop on 4th line.
+Note:Dont use Sop on 4th question.
 2)Use only log4j.
 3)need to see comments.
 4)Always class names first letter shld be Capital.
